@@ -65,7 +65,7 @@ graph TD
 
 ## 👥 Role-Based Access Control (RBAC) Architecture
 
-TaskFlow Pro establishes clear operational. boundaries to ensure data governance and focused execution across three distinct organizational roles:
+TaskFlow Pro establishes clear operational boundaries to ensure data governance and focused execution across three distinct organizational roles:
 
 | Capability / Permission | 🛡️ Administrator | 👔 Project Manager / Bureau Lead | 💻 Team Member / Contributor |
 | :--- | :---: | :---: | :---: |
